@@ -1,6 +1,6 @@
 fastapi==0.163.2
 uvicorn==0.54.0
 httpx==0.29.0
-psycopg[binary]==3.3.9
+psycopg[binary]==3.3.10
 PyYAML==6.0.4
 kafka-python-ng==2.2.3
